@@ -1,6 +1,6 @@
 {
   "releaseSeries": 1,
-  "scriptSha256": "5f95498699c758510d01f3a7b87c28377bf254297ef0e5dbeb0b39ec46dc9824",
+  "scriptSha256": "a044115fffbf8d1c67cabdcd4d4d8b9f35d20d30f68f34c7ff7649a81badfe51",
   "migrationFrom": [
     {
       "version": "0.3.4",
@@ -36,15 +36,15 @@
     }
   ],
   "uuid": "6886291b-f524-441c-844b-c2efae9899a9",
-  "tag_name": "v0.2.1",
-  "name": "禁漫天堂+ v0.2.1",
-  "html_url": "https://github.com/kl5212840-lang/Breeze-plugins/releases/tag/plugins-2026.11.23",
+  "tag_name": "v0.2.2",
+  "name": "禁漫天堂+ v0.2.2",
+  "html_url": "https://github.com/kl5212840-lang/Breeze-plugins/releases/tag/plugins-2026.11.30",
   "assets": [
     {
-      "name": "Jm-v0.2.1.cjs",
-      "browser_download_url": "https://github.com/kl5212840-lang/Breeze-plugins/releases/download/plugins-2026.11.23/Jm-v0.2.1.cjs",
-      "size": 157534
+      "name": "Jm-v0.2.2.cjs",
+      "browser_download_url": "https://github.com/kl5212840-lang/Breeze-plugins/releases/download/plugins-2026.11.30/Jm-v0.2.2.cjs",
+      "size": 160310
     }
   ],
-  "sha256": "5f95498699c758510d01f3a7b87c28377bf254297ef0e5dbeb0b39ec46dc9824"
+  "sha256": "a044115fffbf8d1c67cabdcd4d4d8b9f35d20d30f68f34c7ff7649a81badfe51"
 }

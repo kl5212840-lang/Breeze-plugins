@@ -72,11 +72,11 @@
       "uuid": "6886291b-f524-441c-844b-c2efae9899a9",
       "iconUrl": "https://raw.githubusercontent.com/kl5212840-lang/Breeze-plugins/main/plugins/jm/assets/fO.webp",
       "describe": "禁漫天堂+ 插件，支持登录、收藏和签到。",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "home": "https://github.com/kl5212840-lang/Breeze-plugins/tree/main/plugins/jm",
       "updateUrl": "https://raw.githubusercontent.com/kl5212840-lang/Breeze-plugins/main/updates/v1/jm.json",
       "releaseSeries": 1,
-      "scriptSha256": "5f95498699c758510d01f3a7b87c28377bf254297ef0e5dbeb0b39ec46dc9824",
+      "scriptSha256": "a044115fffbf8d1c67cabdcd4d4d8b9f35d20d30f68f34c7ff7649a81badfe51",
       "migrationFrom": [
         {
           "version": "0.3.4",
@@ -122,12 +122,12 @@
       "uuid": "b28da416-f2d4-4208-a85e-8b4c7c648e48",
       "iconUrl": "https://raw.githubusercontent.com/kl5212840-lang/Breeze-plugins/main/plugins/copy/assets/u3.webp",
       "describe": "拷贝漫画插件，支持登录、收藏。",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "home": "https://github.com/kl5212840-lang/Breeze-plugins/tree/main/plugins/copy",
       "websiteUrl": "https://www.mangacopy.com/",
       "updateUrl": "https://raw.githubusercontent.com/kl5212840-lang/Breeze-plugins/main/updates/v1/copy.json",
       "releaseSeries": 1,
-      "scriptSha256": "59e701eee2bfca2616e466239e52b0144bcca1dd4db4088b1a6bf3f3ceeb3708",
+      "scriptSha256": "9d6dac7f4fa105b4b65d8e8e552d55cc2696459d0887cb6b70f96b399250870e",
       "migrationFrom": [
         {
           "version": "0.1.1",
