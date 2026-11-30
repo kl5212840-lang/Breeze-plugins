@@ -1,0 +1,13 @@
+{
+  "copy": {
+    "inputVersion": "0.2.3",
+    "sha256": "9d6dac7f4fa105b4b65d8e8e552d55cc2696459d0887cb6b70f96b399250870e",
+    "source": "Breeze 3.0.40 iCloud acceptance package"
+  },
+  "jm": {
+    "inputVersion": "0.2.2",
+    "sha256": "a044115fffbf8d1c67cabdcd4d4d8b9f35d20d30f68f34c7ff7649a81badfe51",
+    "source": "Breeze 3.0.40 iCloud acceptance package"
+  },
+  "base": "865502c0b7789b496ce9796b7e8543edf6f4e174"
+}
